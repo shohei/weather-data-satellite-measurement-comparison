@@ -2,6 +2,10 @@
 
 観測データ：24-25Weather_Mawingu.xlsx(2024年4月から2025年12月までの観測データ)
 
+観測場所：Githioro
+![](image/measurement_location.png)
+https://maps.app.goo.gl/kxkqCVjcfWazoWbu7
+
 GEE上でgenerate_csvを実行→Githioro_Weather_Data_Final_Join.csvが生成される
 （CHIRPSで降水量、ERA5で日射量、気温が計算される）
 
