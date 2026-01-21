@@ -5,7 +5,8 @@ import matplotlib.pyplot as plt
 df_sat = pd.read_csv('Githioro_Weather_Data_Final_Join.csv')
 df_sat['date'] = pd.to_datetime(df_sat['date']).dt.date
 
-df_sensor = pd.read_csv('24-25Weather_Mawingu.xlsx - Nyandarua.csv')
+# df_sensor = pd.read_csv('24-25Weather_Mawingu.xlsx - Nyandarua.csv')
+df_sensor = pd.read_csv('24-25Weather_Mawingu_Nyandarua.csv')
 df_sensor['Date'] = pd.to_datetime(df_sensor['Date'], errors='coerce')
 df_sensor = df_sensor.dropna(subset=['Date'])
 
@@ -47,3 +48,4 @@ axes[2].legend()
 
 plt.tight_layout()
 plt.savefig('weather_comparison_plots.png')
+plt.show()
