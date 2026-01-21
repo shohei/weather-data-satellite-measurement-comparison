@@ -8,12 +8,13 @@ GEE上でgenerate_csvを実行→Githioro_Weather_Data_Final_Join.csvが生成�
 ## プロット
 
 ### キャリブレーション前
-plot.pyを使う
+1. convert_xlsx_to_csv.pyを実行→24-25Weather_Mawingu.xlsxから24-25Weather_Mawingu_Nyandarua.csvが生成される
+2. plot.pyを実行
 ![](plot.png)
 
-
 ## キャリブレーション後
-calibration_plot.pyを使う
+1. merge_measurement_and_satellite_data.pyを実行→weather_comparison_merged.csvが生成される
+2. calibration_plot.pyを実行
 ![](calibration_plot.png)
 
 
